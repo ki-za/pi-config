@@ -1,0 +1,69 @@
+{
+  // Master switch for all pi-cut features.
+  "enabled": true,
+
+  // Strip terminal-only formatting, progress redraw noise, and trailing whitespace from bash tool outputs.
+  "terminalCleanup": {
+    "enabled": true,
+    "stripAnsi": true,
+    "collapseCarriageReturns": true,
+    "trimTrailingWhitespace": true
+  },
+
+  // Fold repeated text tool-output lines and blocks.
+  "repetitionFolding": {
+    "enabled": true,
+    "line": {
+      // Fold consecutive identical text tool-output lines.
+      // minRepeats must be an integer >= 2.
+      "enabled": true,
+      "minRepeats": 3
+    },
+    "block": {
+      // Fold consecutive repeated non-empty blocks of lines.
+      // minLines must be an integer >= 3. Default is 4.
+      // minRepeats must be an integer >= 2. Default is 2.
+      "enabled": true,
+      "minLines": 4,
+      "minRepeats": 2
+    }
+  },
+
+  // Truncate individual text tool-output lines after maxChars characters.
+  // maxChars must be an integer >= 1.
+  "lineTruncation": {
+    "enabled": true,
+    "maxChars": 2000
+  },
+
+  // Append an ephemeral reminder to every Nth user prompt before it is sent to the LLM.
+  // The saved session history is not modified. onEvery must be an integer >= 1.
+  // Omit text to use the default reminder.
+  "efficiencyReminder": {
+    "enabled": true,
+    "onEvery": 1,
+    "text": "<system_reminder>\nMinimize tool output, file reads, and irrelevant context, retaining only the data necessary to complete the current task.\n</system_reminder>"
+  },
+
+  // Optional per-tool overrides. Selectors are JavaScript regex strings; "*" means all tools.
+  // Use anchors for exact matches, such as "^read$". Unanchored selectors match substrings.
+  // Defaults before overrides: terminalCleanup only runs on bash; repetitionFolding and
+  // lineTruncation do not run on edit/write.
+  // Tools rules can override those defaults.
+  // Global tools rules are inherited by project config because rules are appended, not replaced.
+  // Overrides are applied in order after the global config, so the last matching entry wins.
+  "tools": [
+    {
+      "selector": "*",
+      "lineTruncation": {
+        "maxChars": 1000
+      }
+    },
+    {
+      "selector": "^read$",
+      "lineTruncation": {
+        "maxChars": 4000
+      }
+    }
+  ]
+}

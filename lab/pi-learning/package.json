@@ -1,0 +1,36 @@
+{
+  "name": "pi-learning-opportunities",
+  "version": "1.0.0",
+  "description": "Pi package port of Learning Opportunities, Orient, and git-commit auto prompting.",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "pi-package",
+    "learning",
+    "education",
+    "skill-development",
+    "expertise",
+    "orientation"
+  ],
+  "author": {
+    "name": "Ported from work by Dr. Cat Hicks and Dr. Michael Mullarkey"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/learning-opportunities.ts",
+      "./extensions/learning-opportunities-auto.ts"
+    ],
+    "skills": [
+      "./skills/learning-opportunities",
+      "./skills/orient"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "build": "echo 'nothing to build'",
+    "check": "echo 'nothing to check'",
+    "clean": "echo 'nothing to clean'"
+  }
+}

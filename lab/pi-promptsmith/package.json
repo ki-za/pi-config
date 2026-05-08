@@ -1,0 +1,93 @@
+{
+  "name": "pi-promptsmith",
+  "version": "0.3.1",
+  "description": "Intent-aware prompt rewriter and execution-contract compiler for Pi",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "prompt-enhancer",
+    "prompt-engineering",
+    "coding-agent",
+    "promptsmith",
+    "ai"
+  ],
+  "type": "module",
+  "main": "./src/index.ts",
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "lint": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "smoke-test": "node --import=tsx ./scripts/smoke-test.mjs",
+    "test": "node --import=tsx --test ./test/*.test.ts",
+    "check": "tsc --noEmit -p tsconfig.json && node --import=tsx ./scripts/smoke-test.mjs && node --import=tsx --test ./test/*.test.ts && eslint . --max-warnings=0 && prettier --check .",
+    "release": "release-it",
+    "release:first": "release-it --first-release"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/ayagmar/pi-promptsmith/main/promptsmith.gif"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayagmar/pi-promptsmith.git"
+  },
+  "homepage": "https://github.com/ayagmar/pi-promptsmith#readme",
+  "bugs": {
+    "url": "https://github.com/ayagmar/pi-promptsmith/issues"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-ai": "^0.63.1",
+    "@mariozechner/pi-coding-agent": "^0.63.1",
+    "@mariozechner/pi-tui": "^0.63.1",
+    "@release-it/conventional-changelog": "^10.0.5",
+    "@sinclair/typebox": "^0.34.48",
+    "@types/node": "^22.19.10",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.8.1",
+    "release-it": "^19.2.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "release-it": {
+    "git": {
+      "commitMessage": "chore(release): v${version}",
+      "tagName": "v${version}",
+      "requireCleanWorkingDir": true,
+      "requireUpstream": true
+    },
+    "github": {
+      "release": true
+    },
+    "npm": {
+      "publish": true
+    },
+    "plugins": {
+      "@release-it/conventional-changelog": {
+        "preset": "conventionalcommits",
+        "infile": "CHANGELOG.md"
+      }
+    }
+  }
+}
