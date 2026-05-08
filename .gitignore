@@ -1,0 +1,50 @@
+# Sensitive
+/auth.json
+
+# Runtime/local state
+/cache/
+/sessions/
+/git/
+/.pi/
+/pi-crash.log
+/run-history.jsonl
+/temp.md
+/mcp-cache.json
+/mcp-npx-cache.json
+/session-manager-config.toml
+
+# Explicitly excluded live roots
+/pi-cut.jsonc
+/presets.json
+/src/
+/todo.md
+/extensions/pi-rtk-optimizer/
+
+# Dependencies/build/cache
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+coverage/
+.cache/
+
+# Nested repos / OS files
+.git/
+.DS_Store
+Thumbs.db
+
+# Generated data
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.pyc
+
+# Local repo governance / sync machinery (not published)
+/COMMIT_POLICY.md
+/COMMIT_PLAN.md
+/DATA_POLICY.md
+/scripts/
