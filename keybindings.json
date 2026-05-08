@@ -1,0 +1,8 @@
+{
+  "tui.select.up": ["ctrl+p", "up"],
+  "tui.select.down": ["ctrl+n", "down"],
+  "tui.editor.undo": "alt+u",
+  "app.model.cycleForward": "alt+{",
+  "app.model.cycleBackward": "alt+}",
+  "app.models.toggleProvider": "ctrl+shift+p"
+}

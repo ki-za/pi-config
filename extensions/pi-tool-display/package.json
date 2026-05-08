@@ -1,0 +1,10 @@
+{
+  "name": "pi-tool-display-local",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npx --yes -p typescript@5.7.3 tsc -p tsconfig.json --noCheck",
+    "test": "npx --yes tsx --test tests/*.test.ts",
+    "check": "npm run build && npm run test"
+  }
+}

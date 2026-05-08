@@ -1,0 +1,38 @@
+{
+  "lastChangelogVersion": "0.74.0",
+  "packages": [
+    "git:github.com/ravshansbox/pi-opencode-zen",
+    "npm:@ogulcancelik/pi-ghostty-theme-sync",
+    "npm:pi-context",
+    "git:github.com/HazAT/pi-interactive-subagents",
+    "./lab/pi-learning",
+    "./lab/pi-config-hazat/extensions/execute-command",
+    "npm:@siesing/pi-shortcuts",
+    "./lab/pi-pack-trethore/packages/pi-cut",
+    "./lab/glimpse",
+    "./lab/pi-promptsmith"
+  ],
+  "skills": [
+    "./lab/pi-config-hazat/skills/presentation-creator",
+    "./lab/pi-config-hazat/skills/self-improve",
+    "./lab/pi-config-hazat/skills/github",
+    "./lab/pi-config-hazat/skills/session-reader"
+  ],
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-5.5",
+  "theme": "ghostty-sync-faaf73d5",
+  "hideThinkingBlock": false,
+  "editorPaddingX": 1,
+  "autocompleteMaxVisible": 10,
+  "defaultThinkingLevel": "low",
+  "terminal": {
+    "showImages": true,
+    "imageWidthCells": 60
+  },
+  "images": {
+    "autoResize": true,
+    "blockImages": false
+  },
+  "quietStartup": true,
+  "treeFilterMode": "default"
+}

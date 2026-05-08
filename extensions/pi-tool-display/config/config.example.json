@@ -1,0 +1,42 @@
+{
+  "registerToolOverrides": {
+    "read": true,
+    "grep": true,
+    "find": true,
+    "ls": true,
+    "bash": true,
+    "edit": true,
+    "write": true
+  },
+  "enableNativeUserMessageBox": true,
+  "readOutputMode": "summary",
+  "searchOutputMode": "count",
+  "mcpOutputMode": "summary",
+  "previewLines": 8,
+  "expandedPreviewMaxLines": 4000,
+  "bashOutputMode": "summary",
+  "bashCollapsedLines": 10,
+  "bashCollapseMultilineCommands": true,
+  "diffViewMode": "auto",
+  "diffSplitMinWidth": 120,
+  "diffCollapsedLines": 24,
+  "diffWordWrap": true,
+  "showTruncationHints": false,
+  "showRtkCompactionHints": false,
+  "toolFrame": {
+    "enabled": true,
+    "defaultGlyphSet": "quiet-dot",
+    "backgroundMode": "none",
+    "density": "compact",
+    "statusLine": "auto",
+    "titleIcon": true,
+    "categoryGlyphSets": {
+      "inspect": "quiet-dot",
+      "edit": "edit-quote",
+      "write": "write-file",
+      "executeRunning": "chevron",
+      "executeCompleted": "bash-compact",
+      "error": "top-corner-error"
+    }
+  }
+}

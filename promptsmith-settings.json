@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "enabled": true,
+  "shortcutEnabled": true,
+  "shortcutKey": "alt+p",
+  "targetFamilyMode": "auto",
+  "fallbackFamily": "gpt",
+  "exactModelOverrides": [],
+  "familyOverrides": [],
+  "enhancerModelMode": "active",
+  "includeRecentConversation": true,
+  "includeProjectMetadata": true,
+  "statusBarEnabled": false,
+  "rewriteStrength": "balanced",
+  "rewriteMode": "auto",
+  "previewBeforeReplace": false,
+  "autoSendEnhancedPrompt": true,
+  "autoSendBusyBehavior": "steer",
+  "preserveCodeBlocks": true,
+  "enhancementTimeoutMs": 45000
+}
